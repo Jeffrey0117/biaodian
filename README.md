@@ -179,6 +179,13 @@ Biaodian 使用四種規則類型：
 - **文本清理**：處理沒有標點的舊文檔
 - **輸入法優化**：語音輸入後自動加標點
 
+## 誰在用
+
+| 專案 | 說明 |
+|------|------|
+| [**Sherpa_ASR**](https://github.com/Jeffrey0117/Sherpa_ASR) | 離線中文語音辨識服務器，內建 punctuation.py |
+| [**ClaudeBot**](https://github.com/Jeffrey0117/ClaudeBot) | Telegram AI 指揮中心，語音辨識後處理用 biaodian 加標點 |
+
 ## 參考資料
 
 - [GB/T 15834-2011 標點符號用法](https://zh.wikipedia.org/wiki/標點符號用法) - 中國國家標準
